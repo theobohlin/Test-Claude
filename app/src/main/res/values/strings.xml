@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pizzeria Bella</string>
+
+    <!-- Activity Titles -->
+    <string name="title_menu">Our Menu</string>
+    <string name="title_pizza_detail">Pizza Details</string>
+    <string name="title_cart">Your Cart</string>
+    <string name="title_order_confirmation">Order Confirmed</string>
+
+    <!-- Home Screen -->
+    <string name="welcome_title">Pizzeria Bella</string>
+    <string name="welcome_subtitle">Handcrafted with love since 1987</string>
+    <string name="btn_view_menu">Browse Our Menu</string>
+    <string name="btn_view_cart">View Cart</string>
+
+    <!-- Menu Screen -->
+    <string name="label_choose_size">Choose Size</string>
+    <string name="label_extra_toppings">Extra Toppings</string>
+
+    <!-- Sizes -->
+    <string name="size_small">Small\n8\"</string>
+    <string name="size_medium">Medium\n12\"</string>
+    <string name="size_large">Large\n14\"</string>
+    <string name="size_xl">XL\n16\"</string>
+
+    <!-- Cart Screen -->
+    <string name="btn_checkout">Place Order</string>
+
+    <!-- Content Descriptions -->
+    <string name="content_desc_cart">View cart</string>
+</resources>
